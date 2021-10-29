@@ -1,0 +1,1 @@
+See guide here https://bloodmc.github.io/GriefDefenderDoc/guide/
