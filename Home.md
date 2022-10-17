@@ -1,1 +1,1 @@
-See guide here https://bloodmc.github.io/GriefDefenderDoc/guide/
+See guide here https://docs.griefdefender.com/wiki
